@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">    
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Code Mentor — обучение коду как искусству</title>
+<link rel="stylesheet" href="style.css" />
+<meta name="description" content="Code Mentor — ментор по креативному программированию для подростков. Амстердамская школа дизайна, чистый код и эстетика будущего." />
+</head>
+<body>
+<header class="header">
+<div class="container flex between">
+<a href="#" class="logo">Stacy OSX</a>
+<nav class="nav" id="nav">
+<a href="#about">Обо мне</a>
+<a href="#mentorship">Менторство</a>
+<a href="guide.html">Гайды</a>
+<a href="#quotes">Отзывы</a>
+<a href="#contact">Контакты</a>
+</nav>
+<button class="burger" id="burger">☰</button>
+</div>
+</header>
+
+
+<main>
+<section class="hero">
+<div class="container hero-inner">
+<h1><span>Я учу код видеть как искусство</span></h1>
+<p class="lead">Креативное программирование, визуальное мышление и технологическая эстетика.</p>
+<div class="cta">
+<a href="#about" class="btn">Обо мне</a>
+<a href="#contact" class="btn ghost">Записаться</a>
+</div>
+</div>
+<div class="pattern"></div>
+</section>
+
+
+<section id="about" class="section about">
+<div class="container grid-2">
+<div class="about-text">
+<h2>Кто я</h2>
+<p>Я — ментор по креативному программированию. Обучаю подростков и взрослых видеть в коде не сухие формулы, а язык выражения идей. Вместе мы создаём проекты с использованием Web технологий и AI искуственного интеллекта.</p>
+<ul class="facts">
+<li>10+ лет опыта</li>
+<li>Ученики в 6 странах</li>
+<li>Автор курса “Coding is Art”</li>
+</ul>
+</div>
+<div class="about-img"></div>
+</div>
+</section>
+
+
+<section id="mentorship" class="section mentorship">
+<div class="container">
+<h2>Направления</h2>
+<div class="grid-4">
+<div class="card"><h3>Design</h3><p>Графический и веб дизайн</p></div>
+<div class="card"><h3>Creative Coding</h3><p>Генеративная графика и анимации</p></div>
+<div class="card"><h3>Frontend</h3><p>Современные сайты и интерфейсы</p></div>
+<div class="card"><h3>AI + Code </h3><p>Программирование при помощи нейросетей </p></div>
+</div>
+</div>
+</section>
+
+
+<section id="quotes" class="section quotes">
+<div class="container">
+<h2>Отзывы учеников</h2>
+<div class="quotes-grid">
+<blockquote>«Теперь я думаю как программист.» <cite>— Алекс</cite></blockquote>
+<blockquote>«Каждый проект превращается в арт!» <cite>— Лина</cite></blockquote>
+<blockquote>«Код стал для меня языком творчества.» <cite>— Стив</cite></blockquote>
+</div>
+</div>
+</section>
+
+
+<section id="contact" class="section contact">
+<div class="container">
+<h2>Связаться</h2>
+<form id="contactForm" class="form">
+<input type="text" id="name" placeholder="Имя" required />
+<input type="email" id="email" placeholder="Email" required />
+<textarea id="message" rows="4" placeholder="Сообщение" required></textarea>
+<button type="submit" class="btn">Отправить</button>
+<div id="formMsg" class="form-msg"></div>
+</form>
+</div>
+</section>
+</main>
+
+
+<footer class="footer">
+<div class="container">© <span id="year"></span> Stacy OSX — код как искусство</div>
+</footer>
+
+
+<script src="script.js"></script>
+</body>
+</html>
